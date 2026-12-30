@@ -1,0 +1,14 @@
+.gold_square_container {
+  background-color: #fff;
+  /* background-color: blue; */
+  display: flex;
+  align-items: center;
+}
+
+.gold_square {
+  width: 12px;
+  height: 12px;
+  background: linear-gradient(rgba(245, 244, 238, 0.626), rgb(200, 135, 5));
+  /* background-color: #fff; */
+  border-radius: 18%;
+}

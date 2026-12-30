@@ -1,0 +1,682 @@
+.right_parent {
+  height: fit-content;
+  width: 304px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.top_right_1st_wrapper {
+  background-color: #fff;
+  /* background-color: black; */
+  width: 304px;
+  height: 278px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right_first_wrapper_holder {
+  background-color: #fff;
+  /* background-color: red; */
+  width: 85%;
+  height: 85%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.today_text {
+  background-color: #fff;
+  font-size: 16px;
+  font-weight: 550;
+  color: #646464;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.zip_wend_patches_sudoku {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  /* align-items: ; */
+  /* justify-content: space-evenly; */
+}
+
+.all_zip_container {
+  background-color: #fff;
+  /* background-color: blue; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon_text_holder {
+  background-color: #fff;
+  /* background-color: yellow; */
+  width: 65%;
+  display: flex;
+  gap: 10px;
+}
+
+.zip_icon_holder {
+  width: 32px;
+  height: 32px;
+  border-radius: 15px;
+}
+
+.zip_img {
+  width: 100%;
+  height: 100%;
+}
+
+.zip_text_holder {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.top_zip_text_holder {
+  background-color: #fff;
+  display: flex;
+  gap: 5px;
+}
+
+.zip_text {
+  background-color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.hashtag_text {
+  background-color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.connections_text {
+  background-color: #fff;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  font-size: 12px;
+  font-weight: 400;
+  color: #646464;
+}
+
+.right_chevron {
+  background-color: #fff;
+  font-size: 20px;
+}
+
+.show_button_holder {
+  background-color: #fff;
+}
+
+.show_wrapper {
+  background-color: #fff;
+  display: flex;
+  width: 50%;
+  gap: 5px;
+}
+
+.show_text {
+  background-color: #fff;
+  color: #515050;
+  font-size: 14px;
+  font-weight: 600;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.down_chevron {
+  background-color: #fff;
+  font-size: 20px;
+  color: #515050;
+}
+
+/* right second container */
+
+.top_right_2nd_wrapper {
+  background-color: #fff;
+  /* background-color: chocolate; */
+  height: 357px;
+  width: 304px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right_second_wrapper_holder {
+  background-color: #fff;
+  /* background-color: red; */
+  width: 90%;
+  height: 90%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  /* gap: 25px; */
+}
+
+.add_feed_wrapper {
+  background-color: #fff;
+  /* background-color: yellow; */
+  width: 100%;
+  height: max-content;
+}
+
+.add_feed_text {
+  background-color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.all_follow_holder {
+  background-color: #fff;
+  width: 100%;
+  height: 80%;
+  /* height: max-content; */
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+
+  /* gap: 20px; */
+}
+
+.axcess_national_godsent {
+  background-color: #fff;
+  /* background-color: blue; */
+  width: 100%;
+}
+
+.all_2ndleft_container {
+  background-color: #fff;
+  /* background-color: gray; */
+  width: 100%;
+  height: max-content;
+  display: flex;
+  gap: 8px;
+}
+
+.axcess_pic_container {
+  background-color: #fff;
+  /* background-color: paleturquoise; */
+  width: 60px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.axcess_img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.header_paragraph_follow_btn_holder {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  /* justify-content: space-between; */
+  gap: 5px;
+}
+
+.axcess_text {
+  background-color: #fff;
+  font-size: 15px;
+  font-weight: 550;
+  /* color: #646464; */
+  color: #000;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.small_company_text {
+  background-color: #fff;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  font-size: 12px;
+  font-weight: 400;
+  /* color: #646464; */
+  color: #000;
+  width: 222px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.plus_follow_parent {
+  background-color: #fff;
+  /* background-color: peru; */
+  border: 1px solid black;
+  width: 90px;
+  height: 30px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 150ms ease-in-out;
+}
+.plus_follow_parent:hover {
+  /* border: 2px solid black; */
+  box-shadow: inset 0 0 0 1px #000;
+  background-color: #eaeaea;
+}
+
+.plus_follow_parent:hover .plus_logo,
+.plus_follow_parent:hover .follow_text,
+.plus_follow_parent:hover .plus_follow_wrapper {
+  color: #000;
+  background-color: #eaeaea;
+}
+
+.plus_follow_wrapper {
+  transition: all 150ms ease-in-out;
+  background-color: #fff;
+  /* background-color: magenta; */
+  width: 75%;
+  display: flex;
+  justify-content: space-between;
+  /* gap: 5px; */
+}
+
+.plus_logo {
+  transition: all 150ms ease-in-out;
+  background-color: #fff;
+  font-size: 18px;
+  color: #515050;
+  /* color: #191919; */
+  /* color: red; */
+}
+
+/* .plus_logo:hover {
+  color: #000;
+} */
+
+.zip_wend_patches_sudoku {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  /* align-items: ; */
+  /* justify-content: space-evenly; */
+}
+
+.all_zip_container {
+  background-color: #fff;
+  /* background-color: blue; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon_text_holder {
+  background-color: #fff;
+  /* background-color: yellow; */
+  width: 65%;
+  display: flex;
+  gap: 10px;
+}
+
+.zip_icon_holder {
+  width: 32px;
+  height: 32px;
+  border-radius: 15px;
+}
+
+.zip_img {
+  width: 100%;
+  height: 100%;
+}
+
+.zip_text_holder {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.top_zip_text_holder {
+  background-color: #fff;
+  display: flex;
+  gap: 5px;
+}
+
+.zip_text {
+  background-color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.hashtag_text {
+  background-color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.follow_text {
+  transition: all 150ms ease-in-out;
+  /* background-color: red; */
+  background-color: #fff;
+  color: #515050;
+  font-size: 14px;
+  font-weight: 600;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.right_chevron {
+  background-color: #fff;
+  font-size: 20px;
+}
+
+.view_button_holder {
+  /* background-color: green; */
+  background-color: #fff;
+}
+
+.view_wrapper {
+  /* background-color: #fff; */
+  /* background-color: green; */
+  /* background-color: #fff; */
+  display: flex;
+  width: max-content;
+  gap: 5px;
+}
+
+.view_text {
+  background-color: #fff;
+  color: #515050;
+  font-size: 14px;
+  font-weight: 600;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.right_arrow {
+  background-color: #fff;
+  font-size: 15px;
+  color: #515050;
+  /* font-weight: 900; */
+}
+
+.right_card_texts {
+  /* background-color: #fff; */
+  margin-top: 15px;
+  /* background-color: khaki; */
+  width: 304px;
+  height: 125px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.footer_1to4_holder {
+  /* background-color: #fff; */
+  /* background-color: green; */
+  height: 75%;
+  display: flex;
+  flex-direction: column;
+  /* gap: 15px; */
+  justify-content: space-between;
+}
+
+.footer_holder {
+  display: flex;
+  /* width: max-content; */
+  /* background-color: #fff; */
+  justify-content: center;
+  /* background-color: blue; */
+  /* justify-content: space-evenly; */
+  gap: 20px;
+}
+
+.footer_text {
+  /* background-color: #fff; */
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  font-size: 12px;
+  font-weight: 400;
+  color: #646464;
+  display: flex;
+  align-items: center;
+}
+
+.down_chevron {
+  /* width: 100%;
+  height: 100%; */
+  font-size: 15px;
+  background-color: #f4f2ee;
+}
+
+.linkedin_footer_holder {
+  display: flex;
+  /* background-color: #fff; */
+  /* background-color: blue; */
+  gap: 7px;
+}
+
+.linkedin_footer_text {
+  /* background-color: #fff; */
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  font-size: 12px;
+  font-weight: 700;
+  color: #0a66c2;
+  display: flex;
+  align-items: center;
+}
+
+.linkedin_logo {
+  margin-left: 1px;
+  width: 15px;
+  height: 15px;
+}

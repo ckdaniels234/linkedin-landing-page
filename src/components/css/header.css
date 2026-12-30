@@ -1,0 +1,329 @@
+.header_holder {
+  height: 5vh;
+  width: 100%;
+  /* background-color: pink; */
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.middle_header_holder {
+  background-color: #fff;
+  /* background-color: blue; */
+  width: 65%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  /* justify-content: center; */
+  align-items: center;
+}
+
+.linkedin_logo_to_profilePic_wrapper {
+  background-color: #fff;
+  /* background-color: darkorange; */
+  width: 78%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-right: 1px solid rgb(216, 213, 213);
+}
+
+.logo_search_holder {
+  background-color: #fff;
+  /* background-color: yellow; */
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  width: 36.8%;
+  /* width: max-content; */
+  height: 100%;
+}
+
+.linkedin_header_icon_holder {
+  width: 35px;
+  height: 35px;
+}
+
+.linkedin_pic {
+  width: 100%;
+  height: 100%;
+}
+
+.search_box_parent {
+  background-color: #fff;
+  /* background-color: red; */
+  width: 280px;
+  height: 35px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  border: 1px solid rgb(216, 213, 213);
+
+  .search_icon {
+    font-size: 15px;
+    margin-left: 15px;
+  }
+
+  .search_box {
+    background-color: #fff;
+    width: 270px;
+    height: 25px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    /* background-color: red; */
+    padding-left: 10px;
+  }
+}
+
+.search_box_parent:hover {
+  background-color: #f4f2ee;
+}
+
+.search_box_parent:hover .search_icon,
+.search_box_parent:hover .search_box {
+  background-color: #f4f2ee;
+}
+
+.writeup_holder {
+  background-color: #fff;
+  /* background-color: green; */
+  display: flex;
+  gap: 10px;
+  /* justify-content: center; */
+  justify-content: flex-end;
+  align-items: center;
+  width: 84.2%;
+  /* width: max-content; */
+  height: 100%;
+  margin-right: 10px;
+
+  ul {
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  li {
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 12px;
+  }
+}
+
+.home_icon {
+  background-color: #fff;
+  font-size: 25px;
+  position: relative;
+}
+
+.outer_red_circle {
+  position: absolute;
+  top: 5px;
+  left: 47.4%;
+  background-color: red;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+
+.inner_white_circle {
+  background-color: #fff;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.outer_red_2_circle {
+  position: absolute;
+  top: 5px;
+  left: 50.7%;
+  background-color: red;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.outer_red_20_circle {
+  position: absolute;
+  top: 5px;
+  left: 62.85%;
+  background-color: red;
+  width: 22px;
+  height: 16px;
+  border-radius: 29%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+.inner_white_2_circle {
+  /* background-color: #fff; */
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.network_icon {
+  background-color: #fff;
+  color: #000;
+  font-size: 20px;
+}
+
+.jobs_icon {
+  background-color: #fff;
+  font-size: 20px;
+}
+
+.messaging_icon {
+  background-color: #fff;
+  font-size: 25px;
+}
+
+.notification_icon {
+  background-color: #fff;
+  font-size: 22px;
+}
+
+.header_nav_texts_home {
+  background-color: #fff;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  font-size: 12px;
+  font-weight: 400;
+  /* color: #646464; */
+  color: #646464;
+}
+
+.header_nav_texts {
+  background-color: #fff;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Ubuntu,
+    Oxygen,
+    Cantarell,
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif,
+    "Apple Color Emoji",
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  font-size: 12px;
+  font-weight: 400;
+  /* color: #646464; */
+  color: #646464;
+}
+
+.me_text_down_chevron {
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+}
+
+.nav_down_chevron {
+  background-color: #fff;
+}
+
+.extreme_rigt_header {
+  background-color: #fff;
+  /* background-color: burlywood; */
+  display: flex;
+  gap: 25px;
+  /* width: 20%; */
+  /* justify-content: flex-end; */
+}
+
+.grid_3x3 {
+  background-color: #fff;
+  font-size: 20px;
+}
+.grid_nav_container {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header_nav_business_down_chevron {
+  background-color: #fff;
+}
+
+.for_businness_text_down_chevron {
+  background-color: #fff;
+  display: flex;
+}
+
+.header_nav_premium_down_chevron {
+  background-color: #fff;
+}
